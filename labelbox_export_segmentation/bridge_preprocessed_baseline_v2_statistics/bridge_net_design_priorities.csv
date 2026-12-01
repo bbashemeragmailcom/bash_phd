@@ -1,0 +1,24 @@
+biomarker,slices,positive,known,negative,unknown,foreground_pixels,positive_percent_known,unknown_percent,median_area_percent,observed_positive_patients,recommendation
+acute_on_chronic_sdh,3599,1,1,0,3598,8199,100.0,99.9722145040289,3.1276702880859375,1,Consider capped class-aware sampling and collect more positives; Review confirmed negative coverage; Review annotation completeness
+basal_ganglia_hemorrhage,3599,150,150,0,3449,406552,100.0,95.83217560433454,0.8131027221679688,150,Review confirmed negative coverage; Review annotation completeness
+cerebral_edema,3599,432,432,0,3167,3871428,100.0,87.99666574048346,2.1661758422851562,432,Review confirmed negative coverage; Review annotation completeness
+chronic_sdh,3599,1,1,0,3598,6100,100.0,99.9722145040289,2.32696533203125,1,Consider capped class-aware sampling and collect more positives; Review confirmed negative coverage; Review annotation completeness
+cortical_involvement,3599,526,526,0,3073,2771116,100.0,85.38482911919978,0.7612228393554688,526,Review confirmed negative coverage; Review annotation completeness
+hemorrhagic_transformation,3599,345,345,0,3254,2074624,100.0,90.41400388996944,0.836181640625,345,Review confirmed negative coverage; Review annotation completeness
+hyperdense_artery_sign,3599,86,86,0,3513,53962,100.0,97.61044734648513,0.22602081298828125,86,Review confirmed negative coverage; Review annotation completeness; Test high-resolution / rare-positive patches
+intracerebral_hemorrhage,3599,650,650,0,2949,2491396,100.0,81.939427618783,1.0066986083984375,650,Review confirmed negative coverage; Review annotation completeness
+intraventricular_hemorrhage,3599,366,366,0,3233,1300178,100.0,89.83050847457628,0.7921218872070312,366,Review confirmed negative coverage; Review annotation completeness
+ischemic_infarct,3599,2069,2069,0,1530,6183031,100.0,42.51180883578772,0.5401611328125,2069,Review confirmed negative coverage
+lacunar_infarcts,3599,245,245,0,3354,166847,100.0,93.19255348707975,0.1895904541015625,245,Review confirmed negative coverage; Review annotation completeness; Test high-resolution / rare-positive patches
+large_artery_atherosclerosis,3599,1,1,0,3598,477,100.0,99.9722145040289,0.1819610595703125,1,Consider capped class-aware sampling and collect more positives; Review confirmed negative coverage; Review annotation completeness; Test high-resolution / rare-positive patches
+large_lesion_1_3_mca_territory,3599,280,280,0,3319,2485025,100.0,92.22006112809113,1.3408660888671875,280,Review confirmed negative coverage; Review annotation completeness
+large_vessel_occlusion,3599,776,776,0,2823,1700080,100.0,78.43845512642402,0.110626220703125,776,Review confirmed negative coverage; Review annotation completeness; Test high-resolution / rare-positive patches
+loss_insular_ribbon_sign,3599,17,17,0,3582,60092,100.0,99.52764656849125,0.9777069091796875,17,Consider capped class-aware sampling and collect more positives; Review confirmed negative coverage; Review annotation completeness
+mass_effect,3599,182,182,0,3417,562281,100.0,94.94303973325924,1.0145187377929688,182,Review confirmed negative coverage; Review annotation completeness
+mca_territory,3599,931,931,0,2668,1398930,100.0,74.13170325090303,0.103759765625,931,Review confirmed negative coverage; Review annotation completeness; Test high-resolution / rare-positive patches
+micro_calcifications,3599,1,1,0,3598,1042,100.0,99.9722145040289,0.397491455078125,1,Consider capped class-aware sampling and collect more positives; Review confirmed negative coverage; Review annotation completeness; Test high-resolution / rare-positive patches
+midline_shift,3599,167,167,0,3432,347916,100.0,95.35982217282579,0.7015228271484375,167,Review confirmed negative coverage; Review annotation completeness
+multiple_lesions,3599,187,187,0,3412,732274,100.0,94.80411225340373,0.7694244384765625,187,Review confirmed negative coverage; Review annotation completeness
+spontaneous_asdh,3599,18,18,0,3581,91682,100.0,99.49986107252015,1.54876708984375,18,Consider capped class-aware sampling and collect more positives; Review confirmed negative coverage; Review annotation completeness
+subarachnoid_extension,3599,153,153,0,3446,467411,100.0,95.74881911642123,0.8968353271484375,153,Review confirmed negative coverage; Review annotation completeness
+temporal_lobe_involvement,3599,215,215,0,3384,1041460,100.0,94.02611836621284,1.132965087890625,215,Review confirmed negative coverage; Review annotation completeness
