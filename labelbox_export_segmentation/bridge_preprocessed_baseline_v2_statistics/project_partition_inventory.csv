@@ -1,0 +1,13 @@
+source_project,split,slices,patients
+LBH,test,168,168
+LBH,train,794,794
+LBH,val,173,173
+MBARR,test,142,142
+MBARR,train,797,797
+MBARR,val,149,149
+MBRR,test,154,154
+MBRR,train,714,714
+MBRR,val,146,146
+MLRR,test,280,280
+MLRR,train,1294,1294
+MLRR,val,275,275
