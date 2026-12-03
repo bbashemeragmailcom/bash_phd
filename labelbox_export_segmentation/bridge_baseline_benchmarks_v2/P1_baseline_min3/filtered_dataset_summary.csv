@@ -1,0 +1,11 @@
+Measure,Count
+Original biomarkers,23
+Retained biomarkers,19
+Excluded biomarkers,4
+Original training patients,3599
+Retained training patients,3599
+Removed training patients,0
+Patients with known supervision,3545
+Patients without known supervision,54
+Patients with retained positive targets,3545
+Patients without retained positive targets,54
