@@ -1,0 +1,8 @@
+{
+  "model": "UNet",
+  "seed": 42,
+  "best_val_dice": 0.5202956944228062,
+  "parameters": 24433287,
+  "seconds": 11780.718372106552,
+  "epochs": 60
+}
