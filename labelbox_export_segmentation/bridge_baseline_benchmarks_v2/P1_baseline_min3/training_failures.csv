@@ -1,0 +1,2 @@
+model,seed,error
+UCTransNet,42,FloatingPointError('Nonfinite loss')

@@ -1,0 +1,8 @@
+{
+  "model": "SwinUNet",
+  "seed": 42,
+  "best_val_dice": 0.499275697505206,
+  "parameters": 41391492,
+  "seconds": 24641.14129972458,
+  "epochs": 99
+}

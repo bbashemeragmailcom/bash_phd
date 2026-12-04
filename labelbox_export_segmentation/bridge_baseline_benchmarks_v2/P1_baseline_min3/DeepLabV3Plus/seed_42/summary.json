@@ -1,0 +1,8 @@
+{
+  "model": "DeepLabV3Plus",
+  "seed": 42,
+  "best_val_dice": 0.5326765567593577,
+  "parameters": 22435811,
+  "seconds": 9313.383307933807,
+  "epochs": 49
+}
