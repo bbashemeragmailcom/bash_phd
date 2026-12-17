@@ -11,3 +11,8 @@ scikit-learn
 torch
 ImageHash
 iterative-stratification
+segmentation-models-pytorch==0.5.0
+timm==1.0.15
+einops
+ml-collections
+transformers==4.49.0
