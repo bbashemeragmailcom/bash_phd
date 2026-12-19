@@ -1,0 +1,6 @@
+{
+  "seed": 42,
+  "best_val_macro_dice": 0.5581755332367244,
+  "epochs_run": 74,
+  "best_epoch": 44
+}

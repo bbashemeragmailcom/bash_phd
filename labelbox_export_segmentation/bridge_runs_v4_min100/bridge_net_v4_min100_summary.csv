@@ -1,0 +1,5 @@
+,Macro Dice (t=0.5),Macro Dice (t=0.5),Macro Dice (t=0.5),Macro Dice (val-tuned),Macro Dice (val-tuned),Macro Dice (val-tuned),mIoU (val-tuned),mIoU (val-tuned),mIoU (val-tuned),Macro Recall (val-tuned),Macro Recall (val-tuned),Macro Recall (val-tuned),Macro Precision (val-tuned),Macro Precision (val-tuned),Macro Precision (val-tuned),Rare Dice (val-tuned),Rare Dice (val-tuned),Rare Dice (val-tuned),Frequent Dice (val-tuned),Frequent Dice (val-tuned),Frequent Dice (val-tuned),Presence Macro AUROC,Presence Macro AUROC,Presence Macro AUROC,Presence Macro Balanced Acc,Presence Macro Balanced Acc,Presence Macro Balanced Acc
+,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+split,,,,,,,,,,,,,,,,,,,,,,,,,,,
+val,0.5581755332367244,,1,0.5671453043311827,,1,0.4186642528993647,,1,0.6691361333184944,,1,0.5129148552507066,,1,0.5978630660883594,,1,0.5569060504121238,,1,,,0,,,0
+test,0.5481095498019706,,1,0.5502963220195587,,1,0.40081917263044875,,1,0.6609925060057307,,1,0.49228551412888966,,1,0.5897125049648446,,1,0.5371575943711301,,1,,,0,,,0
