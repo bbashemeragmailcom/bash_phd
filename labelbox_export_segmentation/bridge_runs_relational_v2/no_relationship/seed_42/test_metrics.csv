@@ -1,0 +1,2 @@
+variant,seed,Macro Dice (t=0.5),mIoU (t=0.5),Macro Recall (t=0.5),Macro Precision (t=0.5),Macro Dice (val-tuned),mIoU (val-tuned),Macro Recall (val-tuned),Macro Precision (val-tuned),Presence Macro AUROC,Presence Macro Balanced Acc
+no_relationship,42,0.5016986839806282,0.3540552970613269,0.6311410597095172,0.43969886493343324,0.5047263288795485,0.3572206206506844,0.6187387160573558,0.45785483552802736,,

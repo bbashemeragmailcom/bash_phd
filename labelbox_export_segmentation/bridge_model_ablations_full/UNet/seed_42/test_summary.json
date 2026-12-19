@@ -1,0 +1,9 @@
+{
+  "model": "UNet",
+  "split": "test",
+  "macro_dsc": 0.4710417904518257,
+  "miou": 0.329709112875517,
+  "macro_recall": 0.5647242335374412,
+  "macro_precision": 0.44291055831377746,
+  "checkpoint_epoch": 39
+}

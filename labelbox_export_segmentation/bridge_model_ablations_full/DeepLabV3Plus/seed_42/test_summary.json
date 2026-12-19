@@ -1,0 +1,9 @@
+{
+  "model": "DeepLabV3Plus",
+  "split": "test",
+  "macro_dsc": 0.5092025044234748,
+  "miou": 0.3582366151995416,
+  "macro_recall": 0.5763057911090756,
+  "macro_precision": 0.5029335996889316,
+  "checkpoint_epoch": 22
+}

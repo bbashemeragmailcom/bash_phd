@@ -1,0 +1,9 @@
+{
+  "model": "SegFormer",
+  "split": "test",
+  "macro_dsc": 0.4524115782786789,
+  "miou": 0.3117334960469637,
+  "macro_recall": 0.5447159575626909,
+  "macro_precision": 0.4170673331388919,
+  "checkpoint_epoch": 37
+}

@@ -1,0 +1,24 @@
+biomarker,original_class_id,known_positive,known_negative,unknown,retained,status,exclusion_reason,new_class_id
+acute_on_chronic_sdh,0,1,0,3598,False,excluded,Fewer than 3 known positive training patients,
+basal_ganglia_hemorrhage,1,150,0,3449,True,retained,,0
+cerebral_edema,2,432,0,3167,True,retained,,1
+chronic_sdh,3,1,0,3598,False,excluded,Fewer than 3 known positive training patients,
+cortical_involvement,4,526,0,3073,True,retained,,2
+hemorrhagic_transformation,5,345,0,3254,True,retained,,3
+hyperdense_artery_sign,6,86,0,3513,True,retained,,4
+intracerebral_hemorrhage,7,650,0,2949,True,retained,,5
+intraventricular_hemorrhage,8,366,0,3233,True,retained,,6
+ischemic_infarct,9,2069,0,1530,True,retained,,7
+lacunar_infarcts,10,245,0,3354,True,retained,,8
+large_artery_atherosclerosis,11,1,0,3598,False,excluded,Fewer than 3 known positive training patients,
+large_lesion_1_3_mca_territory,12,280,0,3319,True,retained,,9
+large_vessel_occlusion,13,776,0,2823,True,retained,,10
+loss_insular_ribbon_sign,14,17,0,3582,True,retained,,11
+mass_effect,15,182,0,3417,True,retained,,12
+mca_territory,16,931,0,2668,True,retained,,13
+micro_calcifications,17,1,0,3598,False,excluded,Fewer than 3 known positive training patients,
+midline_shift,18,167,0,3432,True,retained,,14
+multiple_lesions,19,187,0,3412,True,retained,,15
+spontaneous_asdh,20,18,0,3581,True,retained,,16
+subarachnoid_extension,21,153,0,3446,True,retained,,17
+temporal_lobe_involvement,22,215,0,3384,True,retained,,18

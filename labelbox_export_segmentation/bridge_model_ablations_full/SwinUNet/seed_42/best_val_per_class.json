@@ -1,0 +1,135 @@
+[
+  {
+    "biomarker": "basal_ganglia_hemorrhage",
+    "dsc": 0.7889890432,
+    "iou": 0.6515127207,
+    "recall": 0.9023020624,
+    "precision": 0.7009608796
+  },
+  {
+    "biomarker": "cerebral_edema",
+    "dsc": 0.4707792029,
+    "iou": 0.3078556111,
+    "recall": 0.4801105468,
+    "precision": 0.4618036683
+  },
+  {
+    "biomarker": "cortical_involvement",
+    "dsc": 0.5511013164,
+    "iou": 0.3803587667,
+    "recall": 0.7299367731,
+    "precision": 0.4426511983
+  },
+  {
+    "biomarker": "hemorrhagic_transformation",
+    "dsc": 0.5791144488,
+    "iou": 0.4075729029,
+    "recall": 0.7377999121,
+    "precision": 0.476606313
+  },
+  {
+    "biomarker": "hyperdense_artery_sign",
+    "dsc": 0.2378831312,
+    "iou": 0.1349984983,
+    "recall": 0.2675595238,
+    "precision": 0.2141325923
+  },
+  {
+    "biomarker": "intracerebral_hemorrhage",
+    "dsc": 0.7950167573,
+    "iou": 0.6597741189,
+    "recall": 0.8008428756,
+    "precision": 0.7892747966
+  },
+  {
+    "biomarker": "intraventricular_hemorrhage",
+    "dsc": 0.5639463853,
+    "iou": 0.392705662,
+    "recall": 0.4997544489,
+    "precision": 0.6470591636
+  },
+  {
+    "biomarker": "ischemic_infarct",
+    "dsc": 0.4247115891,
+    "iou": 0.2696087816,
+    "recall": 0.5146549635,
+    "precision": 0.361529157
+  },
+  {
+    "biomarker": "lacunar_infarcts",
+    "dsc": 0.330340183,
+    "iou": 0.1978487951,
+    "recall": 0.3414938923,
+    "precision": 0.3198920236
+  },
+  {
+    "biomarker": "large_lesion_1_3_mca_territory",
+    "dsc": 0.5668118403,
+    "iou": 0.3954901779,
+    "recall": 0.7605059527,
+    "precision": 0.4517540863
+  },
+  {
+    "biomarker": "large_vessel_occlusion",
+    "dsc": 0.2292653737,
+    "iou": 0.1294747221,
+    "recall": 0.5530206927,
+    "precision": 0.1446076239
+  },
+  {
+    "biomarker": "loss_insular_ribbon_sign",
+    "dsc": 0.5112301742,
+    "iou": 0.3433910101,
+    "recall": 0.6989424663,
+    "precision": 0.4029984337
+  },
+  {
+    "biomarker": "mass_effect",
+    "dsc": 0.4010030076,
+    "iou": 0.2507840913,
+    "recall": 0.4378851108,
+    "precision": 0.3698512477
+  },
+  {
+    "biomarker": "mca_territory",
+    "dsc": 0.1840971239,
+    "iou": 0.1013804903,
+    "recall": 0.4471051351,
+    "precision": 0.1159121894
+  },
+  {
+    "biomarker": "midline_shift",
+    "dsc": 0.2756620474,
+    "iou": 0.1598654411,
+    "recall": 0.2972450396,
+    "precision": 0.2570011669
+  },
+  {
+    "biomarker": "multiple_lesions",
+    "dsc": 0.5476969011,
+    "iou": 0.3771229997,
+    "recall": 0.7183283547,
+    "precision": 0.4425691805
+  },
+  {
+    "biomarker": "spontaneous_asdh",
+    "dsc": 0.564904828,
+    "iou": 0.3936357944,
+    "recall": 0.4843115282,
+    "precision": 0.6776754214
+  },
+  {
+    "biomarker": "subarachnoid_extension",
+    "dsc": 0.4275888493,
+    "iou": 0.271931962,
+    "recall": 0.4741841308,
+    "precision": 0.3893315327
+  },
+  {
+    "biomarker": "temporal_lobe_involvement",
+    "dsc": 0.4349763914,
+    "iou": 0.2779359934,
+    "recall": 0.7295791779,
+    "precision": 0.3098567726
+  }
+]

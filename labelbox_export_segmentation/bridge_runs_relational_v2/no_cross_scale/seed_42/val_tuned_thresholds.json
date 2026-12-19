@@ -1,0 +1,78 @@
+{
+  "basal_ganglia_hemorrhage": {
+    "gate": 0.0,
+    "threshold": 0.85
+  },
+  "cerebral_edema": {
+    "gate": 0.0,
+    "threshold": 0.75
+  },
+  "cortical_involvement": {
+    "gate": 0.0,
+    "threshold": 0.65
+  },
+  "hemorrhagic_transformation": {
+    "gate": 0.0,
+    "threshold": 0.75
+  },
+  "hyperdense_artery_sign": {
+    "gate": 0.0,
+    "threshold": 0.9
+  },
+  "intracerebral_hemorrhage": {
+    "gate": 0.0,
+    "threshold": 0.7
+  },
+  "intraventricular_hemorrhage": {
+    "gate": 0.0,
+    "threshold": 0.9
+  },
+  "ischemic_infarct": {
+    "gate": 0.0,
+    "threshold": 0.7
+  },
+  "lacunar_infarcts": {
+    "gate": 0.0,
+    "threshold": 0.2
+  },
+  "large_lesion_1_3_mca_territory": {
+    "gate": 0.0,
+    "threshold": 0.6
+  },
+  "large_vessel_occlusion": {
+    "gate": 0.0,
+    "threshold": 0.5
+  },
+  "loss_insular_ribbon_sign": {
+    "gate": 0.0,
+    "threshold": 0.9
+  },
+  "mass_effect": {
+    "gate": 0.0,
+    "threshold": 0.6
+  },
+  "mca_territory": {
+    "gate": 0.0,
+    "threshold": 0.35
+  },
+  "midline_shift": {
+    "gate": 0.0,
+    "threshold": 0.75
+  },
+  "multiple_lesions": {
+    "gate": 0.0,
+    "threshold": 0.8
+  },
+  "spontaneous_asdh": {
+    "gate": 0.0,
+    "threshold": 0.75
+  },
+  "subarachnoid_extension": {
+    "gate": 0.0,
+    "threshold": 0.85
+  },
+  "temporal_lobe_involvement": {
+    "gate": 0.0,
+    "threshold": 0.9
+  }
+}
