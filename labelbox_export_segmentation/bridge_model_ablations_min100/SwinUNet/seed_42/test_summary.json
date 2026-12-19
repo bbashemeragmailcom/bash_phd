@@ -1,0 +1,9 @@
+{
+  "model": "SwinUNet",
+  "split": "test",
+  "macro_dsc": 0.4609151202511518,
+  "miou": 0.3167747501484885,
+  "macro_recall": 0.5815240777662689,
+  "macro_precision": 0.41224772351591266,
+  "checkpoint_epoch": 34
+}

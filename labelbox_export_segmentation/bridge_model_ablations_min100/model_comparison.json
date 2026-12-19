@@ -1,0 +1,82 @@
+[
+  {
+    "model": "UNet",
+    "split": "val",
+    "Macro DSC": 0.5285882564,
+    "mIoU": 0.3808291687,
+    "Macro Recall": 0.6549931613,
+    "Macro Precision": 0.4801557181
+  },
+  {
+    "model": "UNet",
+    "split": "test",
+    "Macro DSC": 0.515914299,
+    "mIoU": 0.3670398718,
+    "Macro Recall": 0.6343513918,
+    "Macro Precision": 0.4727491216
+  },
+  {
+    "model": "DeepLabV3Plus",
+    "split": "val",
+    "Macro DSC": 0.5341274365,
+    "mIoU": 0.3870337414,
+    "Macro Recall": 0.6461682689,
+    "Macro Precision": 0.4853616408
+  },
+  {
+    "model": "DeepLabV3Plus",
+    "split": "test",
+    "Macro DSC": 0.5210558988,
+    "mIoU": 0.3693493939,
+    "Macro Recall": 0.6235348947,
+    "Macro Precision": 0.4779307086
+  },
+  {
+    "model": "SwinUNet",
+    "split": "val",
+    "Macro DSC": 0.4702405242,
+    "mIoU": 0.3253027588,
+    "Macro Recall": 0.5917548122,
+    "Macro Precision": 0.4101023621
+  },
+  {
+    "model": "SwinUNet",
+    "split": "test",
+    "Macro DSC": 0.4609151203,
+    "mIoU": 0.3167747501,
+    "Macro Recall": 0.5815240778,
+    "Macro Precision": 0.4122477235
+  },
+  {
+    "model": "SegFormer",
+    "split": "val",
+    "Macro DSC": 0.5024228089,
+    "mIoU": 0.3568987398,
+    "Macro Recall": 0.6368169693,
+    "Macro Precision": 0.4384640824
+  },
+  {
+    "model": "SegFormer",
+    "split": "test",
+    "Macro DSC": 0.4931271473,
+    "mIoU": 0.3444619806,
+    "Macro Recall": 0.6294969131,
+    "Macro Precision": 0.4317944383
+  },
+  {
+    "model": "TransUNet",
+    "split": "val",
+    "Macro DSC": 0.5113743036,
+    "mIoU": 0.3660905995,
+    "Macro Recall": 0.6435478001,
+    "Macro Precision": 0.4549650632
+  },
+  {
+    "model": "TransUNet",
+    "split": "test",
+    "Macro DSC": 0.4743750661,
+    "mIoU": 0.3296220469,
+    "Macro Recall": 0.6088792735,
+    "Macro Precision": 0.4285191553
+  }
+]
