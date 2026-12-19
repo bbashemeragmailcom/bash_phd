@@ -1,0 +1,21 @@
+{
+  "basal_ganglia_hemorrhage": 0,
+  "cerebral_edema": 1,
+  "cortical_involvement": 2,
+  "hemorrhagic_transformation": 3,
+  "hyperdense_artery_sign": 4,
+  "intracerebral_hemorrhage": 5,
+  "intraventricular_hemorrhage": 6,
+  "ischemic_infarct": 7,
+  "lacunar_infarcts": 8,
+  "large_lesion_1_3_mca_territory": 9,
+  "large_vessel_occlusion": 10,
+  "loss_insular_ribbon_sign": 11,
+  "mass_effect": 12,
+  "mca_territory": 13,
+  "midline_shift": 14,
+  "multiple_lesions": 15,
+  "spontaneous_asdh": 16,
+  "subarachnoid_extension": 17,
+  "temporal_lobe_involvement": 18
+}
